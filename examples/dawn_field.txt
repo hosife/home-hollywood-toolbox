@@ -1,0 +1,13 @@
+# A three-shot example. One line = one shot of about 5 s.
+# The header lines start with #. Only "start" is required:
+# put your own image next to this file as start_frame.png.
+#
+# family: landscape
+# start: start_frame.png
+# setting: a small flower field between wheat fields at the edge of a pine forest, morning mist, living greens
+# camera: Wide establishing shot, slow lateral tracking, subtle handheld drift
+# seed: 301
+
+Mist drifts slowly over the flowers as the first sunlight touches the tops of the pines
+A light wind moves through the wheat, the mist begins to lift
+The sun rises above the forest edge, dew sparkles on the petals

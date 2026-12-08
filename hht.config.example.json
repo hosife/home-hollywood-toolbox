@@ -1,0 +1,16 @@
+{
+  "comfy_host": "http://127.0.0.1:8188",
+  "workflow": "workflows/my_wan22_i2v_api.json",
+  "output_dir": "renders",
+  "accepted_dir": "accepted",
+  "sets_dir": "sets",
+  "ffmpeg": "ffmpeg",
+  "fps": 16,
+  "seconds_per_shot_estimate": 200,
+  "unload_ollama": false,
+  "defaults": { "width": 848, "height": 480, "frames": 81, "seed": 301 },
+  "style": "Cinematic, 35mm film grain, shallow depth of field, photoreal, natural fluid motion.",
+  "negative_extra": "",
+  "prompt_template": "{action}. {camera}. {setting}. {style}",
+  "node_map": {}
+}

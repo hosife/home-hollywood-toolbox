@@ -1,0 +1,50 @@
+{
+  "routes": {
+    "local": "Your own GPU through ComfyUI. Free, private, slower (about 3-4 min per 5 s shot on a 16 GB card).",
+    "cloud": "A paid online video service you choose. Faster, often better faces and lip sync; costs credits. Always announce the price and get the director's yes before rendering."
+  },
+  "families": {
+    "landscape": {
+      "label": "Landscape / setting",
+      "route": "local",
+      "camera": "Wide establishing shot, slow lateral tracking, subtle handheld drift",
+      "note": "Place, light, season, weather. No face has to act.",
+      "keywords": ["landscape", "field", "forest", "sea", "lake", "river", "mountain", "sky", "dawn", "dusk", "sunset", "sunrise", "fog", "mist", "rain", "snow", "street", "city", "house", "garden", "establishing", "wide", "paysage", "forêt", "aube", "brume", "lac", "décor"]
+    },
+    "detail": {
+      "label": "Detail / insert",
+      "route": "local",
+      "camera": "Extreme close-up, macro lens, very shallow focus, slow push-in",
+      "note": "Hands, objects, textures, drops, petals, a recurring prop. One or two shots.",
+      "keywords": ["hand", "hands", "ring", "bottle", "cup", "glass", "drop", "petal", "leaf", "key", "letter", "clock", "object", "texture", "insert", "macro", "close-up on", "detail", "main", "flacon", "bague", "goutte", "pétale"]
+    },
+    "intimacy": {
+      "label": "Closeness / emotion (non-explicit)",
+      "route": "local first, cloud if the face must hold",
+      "camera": "Close-up on the face, handheld breathing camera, shallow depth of field",
+      "note": "A look, a breath, skin, silence, two people close. Faces drift in long local chains: keep it short.",
+      "keywords": ["look", "gaze", "eyes", "breath", "tear", "smile", "silence", "embrace", "hug", "face", "emotion", "regard", "souffle", "visage", "larme"]
+    },
+    "dialogue": {
+      "label": "Dialogue",
+      "route": "cloud",
+      "camera": "Medium close-up, eye level, gentle handheld",
+      "note": "Someone speaks. Needs a model with audio and lip sync, usually a paid service. Announce the cost first.",
+      "keywords": ["says", "said", "speaks", "talk", "talks", "dialogue", "line", "voice", "whisper", "shout", "asks", "answers", "dit", "parle", "réplique", "voix"]
+    },
+    "movement": {
+      "label": "Movement / action",
+      "route": "local",
+      "camera": "Handheld medium shot following the movement",
+      "note": "Running, following, crowds. Chain 3-4 shots, then restart from an approved frame.",
+      "keywords": ["run", "runs", "running", "walk", "walks", "chase", "follow", "follows", "jump", "dance", "fight", "crowd", "ride", "falls", "court", "fuit", "suit", "danse"]
+    },
+    "observer": {
+      "label": "The machine's eye",
+      "route": "local",
+      "camera": "Static high-angle surveillance view, slow mechanical pan, slight lens distortion",
+      "note": "Corridors, control rooms, people seen by a camera rather than a cinematographer.",
+      "keywords": ["surveillance", "cctv", "camera feed", "monitor", "corridor", "security", "drone", "watched", "observed", "machine", "contrôle", "caméra de surveillance"]
+    }
+  }
+}

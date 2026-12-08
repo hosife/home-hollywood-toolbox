@@ -1,0 +1,8 @@
+hht.config.json
+renders/
+accepted/
+sets/
+workflows/*.json
+!workflows/example_node_map.json
+__pycache__/
+*.pyc
